@@ -3,11 +3,12 @@
  *
  * The sentence speaks straight to the stranger reading it: their coffee
  * is already paid for, by a named woman at a named table, for an exact
- * amount -- and her one condition is that the stranger pass the smile
- * on, because she spent the last of her lunch money so somebody would
- * smile at her first. Warmth first (the paid coffee, the condition),
- * wit second (the chain of smiles as payment), and the twist lands on
- * Marta herself: the punchline costs her, it does not cost the reader.
+ * amount -- and her one condition is that the stranger turn around and
+ * smile back at Marta herself, because she spent the last of her lunch
+ * money. Warmth first (the paid coffee, the condition), wit second (the
+ * smile routed back to the woman who paid for it), and the twist lands
+ * on Marta herself: the sentence ENDS on what the kindness cost her --
+ * her last lunch money -- with no coda after it.
  *
  * The program writes that one sentence to entry.txt inside the
  * directory named by MAKEFUN_OUTPUT_DIR (falling back to /output when
@@ -23,7 +24,7 @@ import { join } from "node:path";
 const SETUP =
   "Stranger, your coffee is already paid for: Marta at table six covered all $4.75 of it,";
 const PUNCH =
-  "and her only condition is that you smile at the next person you see, because she spent the last of her lunch money making sure somebody smiled at her first.";
+  "and her only condition is that you turn around and smile back at table six, because she spent the last of her lunch money.";
 
 const TEXT = `${SETUP} ${PUNCH}`;
 
